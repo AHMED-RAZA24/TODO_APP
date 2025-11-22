@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413') center/cover no-repeat fixed;
+    margin: 0;
+    padding: 0;
+    backdrop-filter: blur(3px);
+}
+
+form {
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.7);
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:nth-child(1) {
+    background: #4CAF50;
+    color: white;
+}
+
+button:nth-child(2) {
+    background: #E53935;
+    color: white;
+}
+
+#printcard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px;
+    gap: 20px;
+}
+
+.idcard {
+    width: 280px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+    transition: .3s;
+}
+
+.idcard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+}
+
+.title {
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
+
+.field {
+    margin: 8px 0;
+}
+
+.label {
+    font-weight: bold;
+    color: #FFD700;
+}
+
+.card-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.editBtn {
+    background: #2196F3;
+    color: white;
+}
+
+.deleteBtn {
+    background: #D32F2F;
+    color: white;
+}
+
+.editBtn:hover {
+    background: #1976D2;
+}
+
+.deleteBtn:hover {
+    background: #B71C1C;
+}

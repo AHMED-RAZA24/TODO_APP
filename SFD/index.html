@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TODO APP</title>
+</head>
+<body>
+
+    <form onsubmit="event.preventDefault();">
+        <h1>ENTER YOUR DETAIL</h1>
+
+        <label> NAME: 
+            <input type="text" id="name" required>
+        </label><br>
+
+        <label> CNIC NUMBER: 
+            <input type="text" id="cnic" required>
+        </label><br>
+
+        <label> BATCH: 
+            <input type="text" id="batch" required>
+        </label><br>
+
+        <label> ROLL NUMBER: 
+            <input type="text" id="rollnumber" required>
+        </label><br>
+
+        <div class="button-group">
+            <button type="button" onclick="addDetail()">ADD</button>
+            <button type="button" onclick="deleteAll()">CLEAR</button>
+        </div>
+    </form>
+     
+    <div id="printcard"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
